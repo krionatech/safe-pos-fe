@@ -22,7 +22,7 @@ export function RegisterForm() {
         <TextField label="Email" type="email" autoComplete="email" {...f.field('email')} />
         <TextField label="Password" type="password" autoComplete="new-password" {...f.field('password')} />
         <TextField label="Phone (optional)" type="tel" autoComplete="tel" {...f.field('phone')} />
-        <Button type="submit" variant="primary" disabled={f.submitting} className="mt-1 min-h-[44px]">{f.submitting ? 'Creating…' : 'Create account'}</Button>
+        
       </form>
     </AuthCard>
   );
