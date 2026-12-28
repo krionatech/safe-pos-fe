@@ -1,0 +1,105 @@
+:root {
+  --pos-color-777: #777;
+  --pos-color-0369a1: #0369a1;
+  --pos-color-047857: #047857;
+  --pos-color-087a50: #087a50;
+  --pos-color-092f24: #092f24;
+  --pos-color-0a8f5d: #0a8f5d;
+  --pos-color-0b6244: #0b6244;
+  --pos-color-0d2a1f: #0d2a1f;
+  --pos-color-10231b: #10231b;
+  --pos-color-119568: #119568;
+  --pos-color-128252: #128252;
+  --pos-color-159866: #159866;
+  --pos-color-16834f: #16834f;
+  --pos-color-17b97c: #17b97c;
+  --pos-color-1b1b1b: #1b1b1b;
+  --pos-color-3979d8: #3979d8;
+  --pos-color-3a2300: #3a2300;
+  --pos-color-3b82f6: #3b82f6;
+  --pos-color-6a8077: #6a8077;
+  --pos-color-6d28d9: #6d28d9;
+  --pos-color-8b5bd6: #8b5bd6;
+  --pos-color-8b5c0a: #8b5c0a;
+  --pos-color-92600a: #92600a;
+  --pos-color-9a6508: #9a6508;
+  --pos-color-b45309: #b45309;
+  --pos-color-be185d: #be185d;
+  --pos-color-bfe8d5: #bfe8d5;
+  --pos-color-c2410c: #c2410c;
+  --pos-color-c24132: #c24132;
+  --pos-color-c9f3e0: #c9f3e0;
+  --pos-color-cbd5d0: #cbd5d0;
+  --pos-color-cfe3da: #cfe3da;
+  --pos-color-d1fae5: #d1fae5;
+  --pos-color-e0f2fe: #e0f2fe;
+  --pos-color-e11d2e: #e11d2e;
+  --pos-color-e1ebe6: #e1ebe6;
+  --pos-color-e6f7ef: #e6f7ef;
+  --pos-color-e8f8ee: #e8f8ee;
+  --pos-color-ede9fe: #ede9fe;
+  --pos-color-edf1ee: #edf1ee;
+  --pos-color-edf8f2: #edf8f2;
+  --pos-color-eff6ff: #eff6ff;
+  --pos-color-f0faf5: #f0faf5;
+  --pos-color-f1f3f2: #f1f3f2;
+  --pos-color-f1f6f4: #f1f6f4;
+  --pos-color-f3f6f4: #f3f6f4;
+  --pos-color-f4faf7: #f4faf7;
+  --pos-color-f4fcf8: #f4fcf8;
+  --pos-color-f59e0b: #f59e0b;
+  --pos-color-f5c2c7: #f5c2c7;
+  --pos-color-f5dca8: #f5dca8;
+  --pos-color-f5f0ff: #f5f0ff;
+  --pos-color-f7faf8: #f7faf8;
+  --pos-color-fce7f3: #fce7f3;
+  --pos-color-fde3a7: #fde3a7;
+  --pos-color-fef3c7: #fef3c7;
+  --pos-color-ffedd5: #ffedd5;
+  --pos-color-fff0ee: #fff0ee;
+  --pos-color-fff0f1: #fff0f1;
+  --pos-color-fff5df: #fff5df;
+  --pos-color-fff8e6: #fff8e6;
+  --pos-color-fff8e9: #fff8e9;
+  --pos-color-fff9e9: #fff9e9;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body { margin: 0; }
+  body {
+    min-height: 100dvh;
+    color: #10231b;
+    font: 14px/1.4 Inter, system-ui, sans-serif;
+    padding-top: env(safe-area-inset-top, 0px);
+    overflow-wrap: anywhere;
+    background: radial-gradient(900px 380px at 15% -80px, #d3f1e3, transparent 70%), #f1f6f4;
+  }
+  button { cursor: pointer; }
+  :focus-visible { outline: 2px solid #0a8f5d; outline-offset: 2px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .paper { transform: none !important; }
+}
+
+/* Print only the receipt (80mm thermal paper). */
+@page { size: 80mm auto; margin: 0; }
+
+@media print {
+  body * { visibility: hidden; }
+  .paper, .paper * { visibility: visible; }
+  .paper { position: absolute; left: 0; top: 0; width: 80mm; animation: none !important; transform: none !important; }
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
