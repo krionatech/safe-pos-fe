@@ -10,7 +10,6 @@ export function AuthCard({ title, subtitle, children }: { title: string; subtitl
         <h1 className="text-[22px] font-extrabold">{title}</h1>
         <p className="mb-4 mt-1 text-mute">{subtitle}</p>
         {children}
-        
       </div>
     </main>
   );
