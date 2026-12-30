@@ -1,6 +1,6 @@
 
 :root {
-  /* Primary brand colors - Orange */
+  /* Orange - buttons and highlights only */
   --pos-color-0a8f5d: #fa6203;
   --pos-color-17b97c: #ff7a2f;
   --pos-color-119568: #e85a00;
@@ -11,42 +11,31 @@
   --pos-color-047857: #c94e00;
   --pos-color-0b6244: #b94700;
 
-  /* Dark brand colors */
+  /* Black / dark */
   --pos-color-092f24: #242424;
   --pos-color-0d2a1f: #242424;
   --pos-color-10231b: #242424;
 
-  /* Light orange backgrounds */
-  --pos-color-bfe8d5: #ffd2b8;
-  --pos-color-c9f3e0: #ffe1cf;
-  --pos-color-d1fae5: #ffe7d9;
-  --pos-color-e6f7ef: #fff1e8;
-  --pos-color-e8f8ee: #fff4ed;
-  --pos-color-edf8f2: #fff8f4;
-  --pos-color-f0faf5: #fff8f4;
-  --pos-color-f4faf7: #fffaf7;
-  --pos-color-f4fcf8: #fffaf7;
-  --pos-color-f7faf8: #fffaf7;
+  /* Keep backgrounds neutral */
+  --pos-color-bfe8d5: #e5e5e5;
+  --pos-color-c9f3e0: #eeeeee;
+  --pos-color-d1fae5: #f0f0f0;
+  --pos-color-e6f7ef: #f5f5f5;
+  --pos-color-e8f8ee: #f7f7f7;
+  --pos-color-edf8f2: #f8f8f8;
+  --pos-color-f0faf5: #f8f8f8;
+  --pos-color-f4faf7: #fafafa;
+  --pos-color-f4fcf8: #fafafa;
+  --pos-color-f7faf8: #fafafa;
 
-  /* Neutral colors */
-  --pos-color-cfe3da: #e8e4e0;
-  --pos-color-e1ebe6: #eae6e2;
-  --pos-color-edf1ee: #f2efec;
-  --pos-color-f1f3f2: #f5f3f1;
-  --pos-color-f1f6f4: #f5f3f1;
-  --pos-color-f3f6f4: #f7f5f3;
-
-  /* Additional theme colors */
-  --pos-primary: #fa6203;
-  --pos-primary-hover: #e85a00;
-  --pos-primary-light: #fff1e8;
-  --pos-primary-soft: #ffe1cf;
-  --pos-dark: #242424;
-  --pos-text: #242424;
-  --pos-muted: #777777;
-  --pos-border: #e8e4e0;
-  --pos-background: #fff8f4;
-  --pos-surface: #ffffff;
+  /* Neutral */
+  --pos-color-cfe3da: #e0e0e0;
+  --pos-color-e1ebe6: #e5e5e5;
+  --pos-color-edf1ee: #eeeeee;
+  --pos-color-f1f3f2: #f2f2f2;
+  --pos-color-f1f6f4: #f5f5f5;
+  --pos-color-f3f6f4: #f7f7f7;
+  
 }
 
 @tailwind base;
@@ -54,25 +43,17 @@
 @tailwind utilities;
 
 @layer base {
-  html,
-  body {
+  html, body {
     margin: 0;
   }
 
   body {
     min-height: 100dvh;
-    color: var(--pos-text);
+    color: #242424;
     font: 14px/1.4 Inter, system-ui, sans-serif;
     padding-top: env(safe-area-inset-top, 0px);
     overflow-wrap: anywhere;
-
-    background:
-      radial-gradient(
-        900px 380px at 15% -80px,
-        #ffe1cf,
-        transparent 70%
-      ),
-      var(--pos-background);
+    background: #f5f5f5;
   }
 
   button {
@@ -80,15 +61,13 @@
   }
 
   :focus-visible {
-    outline: 2px solid var(--pos-primary);
+    outline: 2px solid #fa6203;
     outline-offset: 2px;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
+  *, *::before, *::after {
     animation: none !important;
     transition: none !important;
   }
@@ -109,8 +88,7 @@
     visibility: hidden;
   }
 
-  .paper,
-  .paper * {
+  .paper, .paper * {
     visibility: visible;
   }
 
